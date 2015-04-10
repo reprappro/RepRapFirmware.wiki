@@ -26,7 +26,7 @@ The following test procedure is used to verify commits to the TEST branch are re
 8. Check that all the web interface variable displays work.
 9. Check that web G Code upload works.
 10. Print the uploaded file
-11. Print all the G Code files on the SD card and make sure they work.  If in a rush, just print the first few layers of each.
+11. Print all the G Code files on the SD card and make sure they work.  If in a rush, just print the first few layers of each, but enough to check the part cooling fan functions as expected.
 12. While printing, check that the Pause and Stop buttons work.
 13. Delete the file you just uploaded
 14. Close the Arduino serial monitor
